@@ -4,11 +4,15 @@
 
 **Building digital capability around your business.**
 
-YAVO Labs is a Nepal-based technology and creative company helping businesses build, scale and manage their digital capabilities. We bring software engineering, AI, data, content and creative expertise together to deliver practical technology solutions and dedicated teams for businesses worldwide.
+YAVO Labs is an Umbraco company in Nepal and a provider of dedicated .NET teams for international businesses. We help organisations build, scale and manage their digital capabilities through software engineering, content platforms and creative delivery. We bring software engineering, AI, data, content and creative expertise together to deliver practical technology solutions and dedicated teams for businesses worldwide.
 
 From custom software development and enterprise applications to AI-powered solutions, CMS platforms and dedicated development teams, we help turn ideas into dependable digital products.
 
 🌐 [Website](https://yavolabs.com/) · 💬 [WhatsApp](https://wa.me/9779740882788) · 📍 Madhyapur Thimi, Bhaktapur, Nepal
+
+**Official profiles:** [LinkedIn](https://www.linkedin.com/company/yavolabs) · [Facebook](https://www.facebook.com/yavolabs) · [Instagram](https://www.instagram.com/yavolabs) · [YouTube](https://www.youtube.com/@yavolabs) · [GoodFirms](https://www.goodfirms.co/company/yavo-labs)
+
+**Service pages:** [Dedicated .NET team in Nepal](https://yavolabs.com/expertise/net-development-team-in-nepal/) · [Umbraco company in Nepal](https://yavolabs.com/expertise/umbraco-development-team-in-nepal/)
 
 ---
 
